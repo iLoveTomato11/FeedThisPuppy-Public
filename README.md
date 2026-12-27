@@ -7,7 +7,7 @@
 **A cozy Border Collie desktop pet & 2D pixel companion for Windows**  
 **Windows 治愈系写实边牧桌宠 × 2D 像素互动小游戏**
 
-[![Latest Release](https://img.shields.io/badge/Download-v2.2.0%20Latest%20Release-ff8c42?style=for-the-badge)](https://github.com/iLoveTomato11/FeedThisPuppy-Public/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Download-v2.2.0%20Windows%20ZIP-ff8c42?style=for-the-badge)](https://github.com/iLoveTomato11/FeedThisPuppy-Public/releases/download/v2.2.0/FeedThisPuppy-v2.2.0-win64.zip)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(64--bit)-0078d4?style=for-the-badge)](#requirements)
 [![Feedback](https://img.shields.io/badge/Feedback-Report%20an%20Issue-4caf50?style=for-the-badge)](https://github.com/iLoveTomato11/FeedThisPuppy-Public/issues)
 
@@ -24,10 +24,15 @@
 
 ### Download
 
-- **Latest Release (`v2.2.0`):** [Download Feed this Puppy v2.2.zip](https://github.com/iLoveTomato11/FeedThisPuppy-Public/releases/latest) (`44,745,383 bytes`, ~42.7 MB)
+- **Direct Download (`v2.2.0` Windows 64-bit):** [**FeedThisPuppy-v2.2.0-win64.zip**](https://github.com/iLoveTomato11/FeedThisPuppy-Public/releases/download/v2.2.0/FeedThisPuppy-v2.2.0-win64.zip) (`44,745,383 bytes`, ~42.7 MB)
+- **All Releases Page:** [github.com/iLoveTomato11/FeedThisPuppy-Public/releases/latest](https://github.com/iLoveTomato11/FeedThisPuppy-Public/releases/latest)
+
+> [!IMPORTANT]
+> **⚠️ Do NOT click `<> Code → Download ZIP` or `Source code (zip)`** — those archives only contain `README.md`, `LICENSE`, and promo images (**NO `.exe` inside**). Always download **`FeedThisPuppy-v2.2.0-win64.zip`**.
+
 - **Integrity Check:** Verify with the attached `SHA256SUMS.txt` on the release page:
   ```text
-  38806114FD332A7B33B473E46BECF9177B9871A9A86A4EC8B0DC5C1A55BDCD07  Feed this Puppy v2.2.zip
+  38806114FD332A7B33B473E46BECF9177B9871A9A86A4EC8B0DC5C1A55BDCD07  FeedThisPuppy-v2.2.0-win64.zip
   ```
 
 ### Highlights
@@ -59,12 +64,14 @@
 
 ![Sunny Park, Shopping Street & 21:00 Chewed Sofa Easter Egg](images/promo_04_park_and_egg.png)
 
-### Requirements
+### Requirements & Troubleshooting
 
 - **OS:** Windows 10 / Windows 11 (64-bit)
-- **Portable Build:** No Godot engine or extra runtime required. Extract the ZIP archive and double-click `Feed this Puppy.exe` to start.
+- **Portable Build:** No Godot engine or extra runtime required. Extract **`FeedThisPuppy-v2.2.0-win64.zip`** and double-click `Feed this Puppy.exe` to start.
 - **First Launch & Language:** A language picker appears on first launch (`简体中文` / `English`). You can hot-switch anytime in `2D Cabin -> Settings` or the right-click menu under `Effects & Audio`.
 - **Single Instance:** Please avoid launching multiple copies at the same time to prevent duplicate system tray icons or conflicting save writes.
+- **Can't see `.exe`?** Windows Explorer hides `.exe` extensions by default — look for **`Feed this Puppy`** (with the dog icon, Type: `Application`).
+- **File disappeared after extracting?** If `Feed this Puppy.exe` disappears after extracting, check **Windows Security → Protection history** (unsigned Godot executables can occasionally trigger false positives).
 
 ### Windows SmartScreen Note
 
@@ -95,10 +102,15 @@ Free for **personal playtest only**. Reverse engineering, decompilation, modific
 
 ### 下载安装
 
-- **最新版本（`v2.2.0`）：** [前往下载 Feed this Puppy v2.2.zip](https://github.com/iLoveTomato11/FeedThisPuppy-Public/releases/latest)（`44,745,383 字节`，约 42.7 MB）
+- **直接下载（`v2.2.0` Windows 64 位）：** [**FeedThisPuppy-v2.2.0-win64.zip**](https://github.com/iLoveTomato11/FeedThisPuppy-Public/releases/download/v2.2.0/FeedThisPuppy-v2.2.0-win64.zip)（`44,745,383 字节`，约 42.7 MB）
+- **版本发布页：** [github.com/iLoveTomato11/FeedThisPuppy-Public/releases/latest](https://github.com/iLoveTomato11/FeedThisPuppy-Public/releases/latest)
+
+> [!IMPORTANT]
+> **⚠️ 请勿点击 `<> Code → Download ZIP` 或 `Source code (zip)`** —— 这些压缩包里只有 `README.md`、`LICENSE` 和宣传图（**不包含 `.exe` 程序**）。请务必下载 **`FeedThisPuppy-v2.2.0-win64.zip`**。
+
 - **完整性校验：** 请对照 Release 页面附带的 `SHA256SUMS.txt` 校验压缩包哈希值：
   ```text
-  38806114FD332A7B33B473E46BECF9177B9871A9A86A4EC8B0DC5C1A55BDCD07  Feed this Puppy v2.2.zip
+  38806114FD332A7B33B473E46BECF9177B9871A9A86A4EC8B0DC5C1A55BDCD07  FeedThisPuppy-v2.2.0-win64.zip
   ```
 
 ### 核心亮点
@@ -130,12 +142,14 @@ Free for **personal playtest only**. Reverse engineering, decompilation, modific
 
 ![阳光公园、商业街与 21:00 咬烂沙发彩蛋](images/promo_04_park_and_egg.png)
 
-### 运行要求
+### 运行要求与常见问题
 
 - **操作系统：** Windows 10 / Windows 11（64 位）
-- **免安装单文件版：** 无需安装 Godot 或任何运行库，解压后直接双击 `Feed this Puppy.exe` 即可运行。
+- **免安装单文件版：** 无需安装 Godot 或任何运行库，解压 **`FeedThisPuppy-v2.2.0-win64.zip`** 后直接双击 `Feed this Puppy.exe` 即可运行。
 - **首次启动与语言切换：** 第一次打开会自动弹出语言选择窗口（`简体中文` / `English`），之后随时可在 `2D 小屋 → 设置` 或右键菜单「特效与声音」中热切换语言。
 - **单实例运行：** 请勿重复双击启动多个副本，以免任务栏出现多个托盘图标或同时写入存档。
+- **看不到 `.exe` 后缀？** Windows 资源管理器默认隐藏 `.exe` 扩展名 —— 请寻找带小狗图标的 **`Feed this Puppy`**（类型：`应用程序`）。
+- **解压后文件消失？** 若解压后 `Feed this Puppy.exe` 消失，请检查 **Windows 安全中心 → 保护历史记录**（未签名的 Godot 可执行文件偶发误报隔离）。
 
 ### Windows SmartScreen 提示说明
 
